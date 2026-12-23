@@ -322,7 +322,7 @@ func (s *crushServer) overrideModel(ctx context.Context, bin string, env []strin
 }
 
 // resolveCrushProvider resolves a bare or prefixed model id to its provider
-// using the `crush models` listing ("PriceTag/rits/zai-org/glm-5-3" style:
+// using the `crush models` listing ("PriceTag/rits/zai-org/glm-5-4" style:
 // the provider is the FIRST segment; the model id may itself contain
 // slashes).
 func resolveCrushProvider(ctx context.Context, bin string, env []string, model string) (string, string, error) {

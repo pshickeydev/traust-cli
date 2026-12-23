@@ -139,7 +139,7 @@ func TestMonitorRewrapsOnResize(t *testing.T) {
 // TestMonitorHeaderFitsNarrowTerminals guards the one-line header invariant.
 func TestMonitorHeaderFitsNarrowTerminals(t *testing.T) {
 	for _, width := range []int{40, 60, 80, 200} {
-		m := newMonitor(MonitorHeader{Skill: "secure-code-audit", Harness: "claude", Model: "rits/zai-org/glm-5-3", BudgetCap: 1000000}, nil, width, 30)
+		m := newMonitor(MonitorHeader{Skill: "secure-code-audit", Harness: "claude", Model: "rits/zai-org/glm-5-4", BudgetCap: 1000000}, nil, width, 30)
 		m.tokensIn, m.tokensOut = 123456, 654321
 		out := m.View()
 		for _, line := range strings.Split(strings.TrimRight(out.Content, "\n"), "\n") {
